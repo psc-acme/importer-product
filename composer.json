@@ -1,0 +1,44 @@
+{
+    "name": "psc-acme/importer-product",
+    "description": "Package importer-product for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\ImporterProduct\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.2",
+        "symfony/routing": "^7.0",
+        "nikic/php-parser": "^5.0",
+        "symfony/string": "^7.0",
+        "symfony/validator": "^7.0",
+        "doctrine/collections": "^2.0",
+        "psc-acme/adapter-product": "^1.0",
+        "psc-acme/bridge-product": "^1.0",
+        "psc-acme/middleware-cart": "^1.0"
+    },
+    "require-dev": {
+        "behat/behat": "^3.14",
+        "symfony/phpunit-bridge": "^7.0",
+        "rector/rector": "^1.0"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
